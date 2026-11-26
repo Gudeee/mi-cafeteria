@@ -32,3 +32,9 @@ footer {
     color: white;
     padding: 15px;
 }
+
+/* Mejora adicional: adaptación de imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
