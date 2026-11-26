@@ -14,4 +14,12 @@ Aplicación web sencilla que representa una cafetería.
 
 ## Autor
 
-Tu nombre y apellidos.
+Manuel Gude Cameán.
+
+## Cambios realizados desde GitHub
+
+Este apartado lo he modificado directamente desde GitHub para comprobar la sincronización con el repositorio local.
+
+- Modificación echa desde el navegador.
+- Rama utilizada: main.
+- Objetivo: comprobar la descarga de cambios mediante Git.
